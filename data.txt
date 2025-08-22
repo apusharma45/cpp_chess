@@ -1,0 +1,23 @@
+Player White : Apu
+Player Black : Sharma
+Winner : 
+
+Player White : Jaman
+Player Black : Jubair
+Winner : 
+
+Player White : Sarwad
+Player Black : Apu
+Winner : 
+
+Player White : a
+Player Black : B
+Winner : 
+
+Player White : Nafiz
+Player Black : Jubair
+Winner : 
+
+Player White : Tawhid
+Player Black : Sorup
+Winner : 
